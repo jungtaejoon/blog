@@ -1,6 +1,6 @@
 ---
-title: "Claude 5시간 한도, 첫 메시지부터 5시간을 꽉 채워 기다리지 않는 법"
-description: Slop을 만들다 Claude 한도에 걸릴 때마다 5시간 가까이 기다리는 게 싫어서, 5시간 창을 늘 켜 두는 작은 도구 claude-warmup을 만들었어요.
+title: "Claude 5시간 한도, 더 빨리 초기화(리셋)되게 하는 법"
+description: Claude 5시간 한도는 창의 첫 메시지부터 5시간 뒤에 초기화돼요. 한도를 없앨 순 없지만, 내가 앉기 전에 창이 이미 돌아가고 있으면 리셋이 더 빨리 와요. 그렇게 해 주는 무료 오픈소스 도구 claude-warmup과 함께 정리했어요.
 project: claude-warmup
 ref: claude-5-hour-limit-reset
 image: https://jungtaejoon.github.io/claude-warmup/og.png

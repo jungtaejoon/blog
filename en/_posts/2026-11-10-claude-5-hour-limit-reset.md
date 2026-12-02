@@ -1,6 +1,6 @@
 ---
-title: "How to stop waiting a full 5 hours for Claude's usage limit to reset"
-description: I got tired of waiting out nearly 5 hours every time I hit Claude's limit while building Slop, so I made claude-warmup, a small tool that keeps a 5-hour window always running.
+title: "How to reset Claude's 5-hour limit sooner"
+description: Claude's 5-hour limit resets 5 hours after the first message of a window. You can't remove it, but if a window is already running when you sit down, the reset comes sooner. Here's how, with claude-warmup, a small free open-source tool.
 project: claude-warmup
 ref: claude-5-hour-limit-reset
 image: https://jungtaejoon.github.io/claude-warmup/og.png
