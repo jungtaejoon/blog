@@ -7,6 +7,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer-when-downgrade">{% comment %} 블로그에서 Slop으로 간 방문을 Slop이 slop-log로 셀 수 있게 전체 주소를 넘겨요 (기본값은 사이트 주소만 넘김) {% endcomment %}
 {% seo %}
 {% if L == "en" %}<link type="application/atom+xml" rel="alternate" href="{{ '/feed/en.xml' | absolute_url }}" title="Slop Log (English)">{% else %}{% feed_meta %}{% endif %}{% if L != "en" %}<link rel="alternate" type="application/rss+xml" title="Slop Log (RSS)" href="{{ '/rss.xml' | absolute_url }}">{% endif %}
 {%- if alt %}
