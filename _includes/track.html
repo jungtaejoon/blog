@@ -1,7 +1,7 @@
 <script>
 /* 방문 수 세기: 어떤 페이지를 봤는지, 처음에 어디서 왔는지만 세요. IP·쿠키 같은 방문자 정보는 저장하지 않아요. 검색 로봇은 세지 않아요. */
 (function () {
-  if (navigator.webdriver || /bot|crawl|spider|slurp|headless|preview|lighthouse/i.test(navigator.userAgent)) return;
+  if (navigator.webdriver || /bot|crawl|spider|slurp|headless|preview|lighthouse|yeti|daumoa|daum\/\d|scrap|python|curl|wget|httpclient|okhttp|java\/|facebookexternalhit|bytespider|ia_archiver/i.test(navigator.userAgent)) return;
   var S = [[/(^|\.)google\./, "google"], [/(^|\.)naver\.(com|me)$/, "naver"], [/(^|\.)daum\.net$|(^|\.)kakao\.com$/, "daum-kakao"],
     [/(^|\.)bing\.com$/, "bing"], [/(^|\.)duckduckgo\.com$/, "duckduckgo"], [/(^|\.)yahoo\./, "yahoo"], [/^t\.co$|(^|\.)x\.com$|(^|\.)twitter\.com$/, "x"],
     [/(^|\.)facebook\.com$/, "facebook"], [/(^|\.)instagram\.com$/, "instagram"], [/(^|\.)threads\.(net|com)$/, "threads"], [/(^|\.)youtube\.com$/, "youtube"],
