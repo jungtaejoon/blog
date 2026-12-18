@@ -1,6 +1,6 @@
 ---
 title: "This week on Slop: a speech timer that measures your own pace, an error-message prompt that gives one fix at a time, and exam-trend charts"
-description: New on Slop in the third week of December: a speech script timer, a beginner's error-message prompt, and two updates from AllTests, a Korean exam-practice site, including its 31,068-question AI mock exam bank.
+description: "New on Slop in the third week of December: a speech script timer, a beginner's error-message prompt, and two updates from AllTests, a Korean exam-practice site, including its 31,068-question AI mock exam bank."
 project: slop
 ref: slop-weekly-speech-timer-error-prompt-exam-trends
 kind: weekly
